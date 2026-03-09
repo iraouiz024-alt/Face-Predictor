@@ -27,7 +27,7 @@ def main():
     # Simulate inference time for UX
     time.sleep(1.5)
     
-    ethnicities = ["White", "Black", "Asian", "Indian", "Others"]
+    ethnicities = ["White", "Black", "Asian", "Indian", "Hispanic", "Middle Eastern"]
     genders = ["Male", "Female"]
     
     result = {
